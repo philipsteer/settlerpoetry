@@ -1,17 +1,16 @@
 # Built with Jekyll 3.6.0
 
 # Setup
-title:               Ed.
-tagline:             'a jekyll theme for minimal editions'
-description:         'Ed is a Jekyll theme designed for textual editors based on minimal computing principles, and focused on legibility and flexibility.'
-url:                 'https://philipsteer.github.io'
-baseurl:             ' '
+title:               "Settler Poetry"
+tagline:             
+description:         "An online anthology of nineteenth-century environmental poetry from Australia and New Zealand"
+url:                 "https://philipsteer.github.io"
+baseurl:             "/settlerpoetry"
 
 # About/contact
 author:
-  name:              Alex Gil
-  url:               https://twitter.com/elotroalex
-  email:             colibri.alex@gmail.com
+  name:              Philip Steer
+  email:             p.steer@massey.ac.nz
 
 # Color scheme. Options: red, orange, magenta, cyan, blue, brown
 color-scheme:
