@@ -2,8 +2,8 @@
 
 # Setup
 title:               "Settler Poetry"
-tagline:             
-description:         "An online anthology of nineteenth-century environmental poetry from Australia and New Zealand"
+tagline:             "An online anthology of nineteenth-century environmental poetry from Australia and New Zealand"
+description:         
 url:                 "https://philipsteer.github.io"
 baseurl:             "/settlerpoetry"
 
@@ -13,7 +13,7 @@ author:
   email:             p.steer@massey.ac.nz
 
 # Color scheme. Options: red, orange, magenta, cyan, blue, brown
-color-scheme:
+color-scheme:  blue
 
 # Permalinks
 permalink: pretty
